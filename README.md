@@ -27,6 +27,7 @@ Todo está hecho en **PHP**, partiendo de los ejemplos y apuntes del profesor.
 | [EjemploExamen II](EjemploExamen%20II) | Ejemplo Examen II: CRUD de usuarios (BD usuariosctl) con PIN de acceso por sesión de 5 minutos, incrementar saldo y actualizar bloqueos |
 | [EjemploExamen III](EjemploExamen%20III) | Ejemplo Examen III: contador con sesión, información de países con arrays y aplicación de compras con la BD comprasdb (carpeta examarzo) |
 | [ExamenPrimeraEVAWenzel(26-11-26)](ExamenPrimeraEVAWenzel(26-11-26)) | Examen 1ª evaluación: reservas de clases de gimnasio (BD gestionfitness) con PDO, MVC, transacción y cookie de una reserva al día |
+| [Examen1EVA(Solucion Alberto)](Examen1EVA(Solucion%20Alberto)) | Solución del profesor Alberto del examen de la 1ª evaluación (reservas de gimnasio), para comparar con la mía |
 
 ## Soluciones del profesor
 
