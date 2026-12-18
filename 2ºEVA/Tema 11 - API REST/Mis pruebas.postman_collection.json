@@ -1,0 +1,149 @@
+{
+	"info": {
+		"_postman_id": "d41e0e3c-af60-42d7-b270-f66bfddd42bb",
+		"name": "Mis pruebas",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19510113"
+	},
+	"item": [
+		{
+			"name": "GET todos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost/php/CURSO_2022_2023/php2022/Servicios_REST/EjemploREST/srv/server.php/clientes/",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"php",
+						"CURSO_2022_2023",
+						"php2022",
+						"Servicios_REST",
+						"EjemploREST",
+						"srv",
+						"server.php",
+						"clientes",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET 1001",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost/php/CURSO_2022_2023/php2022/Servicios_REST/EjemploREST/srv/server.php/clientes/1001",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"php",
+						"CURSO_2022_2023",
+						"php2022",
+						"Servicios_REST",
+						"EjemploREST",
+						"srv",
+						"server.php",
+						"clientes",
+						"1001"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT incrementa veces al cliente 1001",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"valor\" : \"10\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/php/CURSO_2022_2023/php2022/Servicios_REST/EjemploREST/srv/server.php/clientes/1001",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"php",
+						"CURSO_2022_2023",
+						"php2022",
+						"Servicios_REST",
+						"EjemploREST",
+						"srv",
+						"server.php",
+						"clientes",
+						"1001"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Alta 5001",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost/php/CURSO_2022_2023/php2022/Servicios_REST/EjemploREST/srv/server.php/clientes/5001",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"php",
+						"CURSO_2022_2023",
+						"php2022",
+						"Servicios_REST",
+						"EjemploREST",
+						"srv",
+						"server.php",
+						"clientes",
+						"5001"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE borrar 5001",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost/php/CURSO_2022_2023/php2022/Servicios_REST/EjemploREST/srv/server.php/clientes/5001",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"php",
+						"CURSO_2022_2023",
+						"php2022",
+						"Servicios_REST",
+						"EjemploREST",
+						"srv",
+						"server.php",
+						"clientes",
+						"5001"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

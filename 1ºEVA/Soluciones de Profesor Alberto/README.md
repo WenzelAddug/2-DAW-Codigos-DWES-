@@ -10,10 +10,13 @@ La carpeta se va actualizando después de cada clase con él, así que puede que
 
 | Carpeta | Qué hay |
 |---|---|
-| `soluciones01` … `soluciones09` | Soluciones de cada boletín de ejercicios (en `soluciones09` está el control de BD `ControlDB-I`: login de clientes y listado de sus pedidos) |
+| `soluciones01` … `soluciones09` | Soluciones de cada boletín de ejercicios (en `soluciones09` están los controles de BD `ControlDB-I`: login de clientes y listado de sus pedidos, y `ControlDB-II`: rebajar precios de productos una vez al día con cookie) |
 | `ejemplosformularios` | Ejemplos de formularios |
 | `POO_ejemplos` | Ejemplos de programación orientada a objetos (herencia, interfaces, traits, métodos mágicos...) |
 | `BD_PDO_ejemplos` | Ejemplos de acceso a base de datos con PDO |
 | `tareas` | Soluciones de las tareas (cinco dados, piedra papel tijera, casino, foro, frutería...) |
+| `Ejemplocsfr` | Ejemplo de ataque CSRF y cómo protegerse con un token en la sesión (transferencia bancaria) |
+| `ServiciosWEB_TEO` | Teoría del Tema 11: introducción a REST en PHP |
+| `Servicios_REST` | Tema 11 - API REST: consumir APIs desde PHP (`EjemploAPI`), servidor REST con cliente JS (`EjemploREST`) y peticiones asíncronas (`Asincrono`) |
 | `exam` | Control / examen |
 | `testphp` | Prueba básica de PHP |

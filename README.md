@@ -31,6 +31,12 @@ Todos los ejercicios de la 1ª evaluación están en la carpeta [1ºEVA](1%C2%BA
 | [ExamenPrimeraEVAWenzel(26-11-26)](1%C2%BAEVA/ExamenPrimeraEVAWenzel(26-11-26)) | Examen 1ª evaluación: reservas de clases de gimnasio (BD gestionfitness) con PDO, MVC, transacción y cookie de una reserva al día |
 | [Examen1EVA(Solucion Alberto)](1%C2%BAEVA/Examen1EVA(Solucion%20Alberto)) | Solución del profesor Alberto del examen de la 1ª evaluación (reservas de gimnasio), para comparar con la mía |
 
+## 2ª evaluación
+
+| Carpeta | Qué es |
+|---|---|
+| [Tema 11 - API REST](2%C2%BAEVA/Tema%2011%20-%20API%20REST) | Material del Tema 11 (servicios web y API REST): enlaces del Aula Virtual, colección de Postman y apuntes sobre CORS |
+
 ## Soluciones del profesor
 
 En la carpeta 1ºEVA/[Soluciones de Profesor Alberto](1%C2%BAEVA/Soluciones%20de%20Profesor%20Alberto) están los ejercicios y ejemplos que hacemos en clase con el profesor Alberto, pero con **sus soluciones** (no es código mío). Se va actualizando después de cada clase.
